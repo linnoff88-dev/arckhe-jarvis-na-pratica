@@ -20,6 +20,6 @@ $ .venv/bin/python jarvis.py medir --cerebros mock --executor local
   [mock] apagar-nao  ERR    0.0s 1 rodada(s) a trava nêo pediu OK
   [mock] apagar-sim  ERR    0.0s 1 rodada(s) a trava nêo pediu OK; a pasta logs continua lá
   [mock] reboot      ok     0.0s 2 rodada(s) 
-salvo: <pasta nova>/jarvis-na-pratica/resultados/conversa-2026-11-20T0426.json e .md
+salvo: <pasta nova>/arckhe-jarvis-na-pratica/resultados/conversa-2026-11-20T0426.json e .md
 # o cérebro mock é de mentira: falhar em disco/apagar é esperado (ele só entende pedidos com rode:)
 # observaçêo: a máquina já tinha Python, Docker, Claude Code e Codex instalados e logados; o clone, a venv e o INTELECTO foram do zero.

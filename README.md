@@ -1,8 +1,8 @@
 ï»¿# ê°Å¸Â§Â  Jarvis na prêÂ¡tica ê¢â¬â cêÂ©rebro trocêÂ¡vel
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -159,6 +159,6 @@ GrêÂ¡tis no [ARCKHÉ AI](https://ARCKHÉ AI), direto na internet.
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
