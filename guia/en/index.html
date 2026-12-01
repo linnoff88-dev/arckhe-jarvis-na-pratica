@@ -1,46 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Swappable brain: switch your assistant’s AI, while its memory and safety lock stay — Jarvis in Practice</title>
 <meta name="description" content="Swappable brain: a free personal assistant that lives on your computer or server. You can switch the AI that thinks for it (Claude, Codex, or a low-cost model), while its memory and safety lock stay. Measured: 6 out of 6 on all three.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
-<link rel="alternate" hreflang="x-default" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-jarvis-na-pratica/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-jarvis-na-pratica/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-jarvis-na-pratica/guia/es/">
+<link rel="alternate" hreflang="x-default" href="https://linnoff88-dev.github.io/arckhe-jarvis-na-pratica/guia/">
+<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-jarvis-na-pratica/guia/en/">
 <meta property="og:title" content="Swappable brain — switch your assistant’s AI, while its memory and safety lock stay">
 <meta property="og:description" content="Claude Code, Codex, or OpenRouter in the same assistant. The same conversation measured on all three.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-/guia/assets/banner-en.jpg">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-jarvis-na-pratica/guia/assets/../capa/capa.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
-    --fill:#FACC15; --tint:rgba(250,204,21,.12); --ok:#7CE0C6; --bad:#F0918A;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --fill:#6C67BD; --tint:rgba(250,204,21,.12); --ok:#6C67BD; --bad:#F0918A;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
-    --fill:#FACC15; --tint:#FEF9C3; --ok:#0E6B55; --bad:#A83426;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --fill:#6C67BD; --tint:#6C67BD; --ok:#0E6B55; --bad:#A83426;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
+  body.light pre .k{color:#aa85b1}
   body.light nav{background:rgba(246,247,249,.85)}
-  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#FACC15 55%)}
+  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#6C67BD 55%)}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
   h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
   a{color:var(--amb);text-decoration:none}
-  body.light main a:not(.btn),body.light footer a{color:#854d0e;text-decoration:underline;text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light main a:not(.btn),body.light footer a{color:#6C67BD;text-decoration:underline;text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   code,pre{font-family:"JetBrains Mono",monospace}
   p code,li code,td code{font-size:.9em;background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:.05em .35em}
   .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
@@ -62,7 +63,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:var(--tint)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--fill);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--fill);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   nav .links a.sec{white-space:nowrap}
   @media(max-width:1360px){nav .links a.opt{display:none}}
@@ -97,7 +98,7 @@
   pre .c{color:#7d7d8a} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:28px}
   .step>div{min-width:0}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--fill);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--fill);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .5em}
   .quem{display:inline-block;font-family:Sora;font-size:.75rem;letter-spacing:.06em;color:var(--txt);background:var(--tint);border:1px solid var(--line);border-radius:999px;padding:.1em .7em;margin-left:.5em;vertical-align:middle;font-weight:600}
@@ -131,10 +132,10 @@
   .card ul{margin:8px 0 0;padding-left:20px}.card li{margin:5px 0}
   /* proof */
   .prova{background:var(--card);border:1px solid var(--amb);border-radius:16px;padding:26px 26px 22px;margin-top:6px}
-  body.light .prova{border-color:#EAB308}
+  body.light .prova{border-color:#6C67BD}
   .tl{list-style:none;margin:0;padding:0;counter-reset:t}
   .tl li{position:relative;padding:0 0 18px 48px;counter-increment:t}
-  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#1a1206;font:800 .95rem/32px Sora,sans-serif;text-align:center}
+  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#0a0a14;font:800 .95rem/32px Sora,sans-serif;text-align:center}
   .tl li::after{content:"";position:absolute;left:15px;top:36px;bottom:4px;width:2px;background:var(--line)}
   .tl li:last-child::after{display:none}
   .tl b{font-family:Sora}
@@ -179,7 +180,7 @@
     <a class="sec opt" href="#prova">The proof</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Switch theme" title="Switch theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/jarvis-na-pratica" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-jarvis-na-pratica" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -197,7 +198,7 @@
         <a class="btn ghost" href="#comecar">Get started</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-en.jpg" alt="Swappable brain: Claude, Codex, or OpenRouter in the same assistant, while the deletion safety lock stays the same"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Swappable brain: Claude, Codex, or OpenRouter in the same assistant, while the deletion safety lock stays the same"></figure>
   </div>
 </header>
 
@@ -205,14 +206,14 @@
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">In one sentence</span>
   <p><strong>INTELECTO v2</strong> is a free personal assistant made by ARCKHÉ that lives on your computer. It talks with you, saves what you ask it to remember, and works with files, always with a safety lock. Here it comes ready to use under the nickname <strong>Jarvis</strong> (the Iron Man assistant), with a <strong>swappable brain</strong>: the AI that thinks for it can be <strong>Claude Code</strong> or <strong>Codex</strong>, which you use with your existing Claude or ChatGPT subscription, or <strong>OpenRouter</strong>, an online AI marketplace that charges a few cents per use. We had all three handle the same conversation on the same machine, then measured accuracy, time, and cost.</p>
-  <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="Jarvis in Practice: the same conversation, all three brains, when to use each, the safety lock stays the same, measured proof, how to get started" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Jarvis in Practice: the same conversation, all three brains, when to use each, the safety lock stays the same, measured proof, how to get started" loading="lazy" style="width:100%;display:block"></figure>
   <div class="card" style="margin-top:22px;border-left:3px solid var(--fill)"><h3>✅ This is for you if…</h3><ul>
     <li>You have a <strong>computer or server</strong> for the assistant to live on. A phone cannot run it (your phone is only for Telegram). A server is a computer rented online that stays on. Rent usually costs a few dollars a month, depending on its size.</li>
     <li>You have a <strong>paid Claude or ChatGPT plan</strong>, or you are willing to add a few dollars of credit to OpenRouter.</li>
   </ul>
   <p><strong>Where we tested it:</strong> only on a rented Linux server (4 processors, 15 GB of memory). We did not test it on a smaller machine or on your Windows PC or Mac. Claude Code and Codex work on Windows, Mac, and Linux, but we only verified the sandbox and Jarvis on Linux.</p>
   <p><strong>Never rented a server?</strong> Search for “VPS” (virtual private server) at any provider, choose Ubuntu (a Linux system), and note the address (a number like 203.0.113.10), username, and password they give you.</p>
-  <p><strong>How to connect:</strong> on Windows, open the <strong>Terminal</strong> app (or PowerShell); on Mac, open the <strong>Terminal</strong> app. Type <strong>ssh user@address</strong> (for example, ssh root@203.0.113.10), press Enter, and type your password. You’re in: what you type now runs on the server. This remote terminal connection is called SSH.</p><p><strong>Don’t have any of this yet?</strong> Start with the <a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">concept guide (in Portuguese)</a>. It explains the ideas without requiring an installation. Come back when you have one of the subscriptions.</p></div>
+  <p><strong>How to connect:</strong> on Windows, open the <strong>Terminal</strong> app (or PowerShell); on Mac, open the <strong>Terminal</strong> app. Type <strong>ssh user@address</strong> (for example, ssh root@203.0.113.10), press Enter, and type your password. You’re in: what you type now runs on the server. This remote terminal connection is called SSH.</p><p><strong>Don’t have any of this yet?</strong> Start with the <a href="https://linnoff88-dev.github.io/arckhe-jarvis-na-pratica/guia/" target="_blank" rel="noopener">concept guide (in Portuguese)</a>. It explains the ideas without requiring an installation. Come back when you have one of the subscriptions.</p></div>
 </div></section>
 
 <section id="explicado"><div class="wrap">
@@ -281,7 +282,7 @@
     <div class="card"><h3>3. Approve what makes sense</h3><p>The AI shows you the plan. You approve it, and it installs everything and runs the test conversation with the brain you chose.</p></div>
   </div>
   <div class="pedido" style="margin-top:20px;position:relative">
-<pre id="pedidoTxt" style="white-space:pre-wrap">Read the “Jarvis in Practice” project at https://github.com/linnoff88-dev/jarvis-na-pratica (the README explains everything, including installation).
+<pre id="pedidoTxt" style="white-space:pre-wrap">Read the “Jarvis in Practice” project at https://github.com/linnoff88-dev/arckhe-jarvis-na-pratica (the README explains everything, including installation).
 Then check this machine and answer me in simple English:
 1. Which of the three brains can I already use here (Claude Code, Codex, or OpenRouter)?
 2. What still needs to be installed or enabled, and does the sandbox work on this machine?
@@ -293,7 +294,7 @@ If I approve, first run the test without AI, then run the test conversation usin
   <p class="mut" style="margin-top:12px">On a new server, the sandbox is not there yet. Your AI will suggest installing <strong>Docker</strong> (the program that creates the sandbox) and install it only after you say yes.</p>
   <div class="card" style="margin-top:16px"><h3>🧪 What is the “test without AI”?</h3><p>Before you spend money on a real AI, the kit runs the conversation with a <strong>dummy brain</strong> that does not think. It only checks that the installation, memory, and safety lock work. Half the steps fail on purpose because this brain does not understand the requests. That does not mean anything is broken.</p></div>
   <div class="card" style="margin-top:16px"><h3>🛠️ Are you technical and prefer to install it by hand?</h3><p>The step-by-step installation, with commands, files, and tests, is in the GitHub README.</p><p><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-jarvis-na-pratica/blob/main/README.en.md#technical-install" target="_blank" rel="noopener">See the technical installation guide</a></p></div>
-  <p class="mut" style="margin-top:16px">Want to understand Jarvis’s 8 parts first? The <a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">INTELECTO v2 guide (in Portuguese)</a> and the <a href="https://linnoff88-dev.github.io/arckhe-/" target="_blank" rel="noopener">free course (in Portuguese)</a> explain each one. The <a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">concept guide (in Portuguese)</a> shows two ways to talk to AI through Telegram.</p>
+  <p class="mut" style="margin-top:16px">Want to understand Jarvis’s 8 parts first? The <a href="https://linnoff88-dev.github.io/arckhe-jarvis-na-pratica/guia/" target="_blank" rel="noopener">INTELECTO v2 guide (in Portuguese)</a> and the <a href="https://linnoff88-dev.github.io/arckhe-jarvis-na-pratica/arckhe-/" target="_blank" rel="noopener">free course (in Portuguese)</a> explain each one. The <a href="https://linnoff88-dev.github.io/arckhe-jarvis-na-pratica/guia/" target="_blank" rel="noopener">concept guide (in Portuguese)</a> shows two ways to talk to AI through Telegram.</p>
 </div></section>
 
 <section id="telegram"><div class="wrap">
@@ -353,7 +354,7 @@ If I approve, first run the test without AI, then run the test conversation usin
   <div class="wrap">
     <div class="pill">INTELECTO v2</div><div class="pill">Claude Code</div><div class="pill">Codex</div><div class="pill">OpenRouter</div><div class="pill">Python 3</div>
     <p style="margin-top:18px">Jarvis in Practice · free on ARCKHÉ AI, right here online ·
-      <a href="https://github.com/linnoff88-dev/jarvis-na-pratica">linnoff88-dev/jarvis-na-pratica</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-jarvis-na-pratica">linnoff88-dev/jarvis-na-pratica</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
