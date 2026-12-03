@@ -148,4 +148,4 @@ The brain never touches the machine. It returns `{"texto", "chamadas"}`; INTELEC
 ## Credits and license
 
 Built on [INTELECTO v2](https://github.com/linnoff88-dev/intelecto-v2) ([guide](https://linnoff88-dev.github.io/arckhe-jarvis-na-pratica/guia/) (in Portuguese)). MIT.  
-Free on [ARCKHÉ AI](https://ARCKHÉ AI), available directly on the internet.
+Free on [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/), available directly on the internet.
