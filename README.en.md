@@ -1,6 +1,6 @@
 # 🧠 Jarvis na prática — a swappable brain
 
-[![Jarvis na prática: a swappable brain](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jarvis-na-pratica/guia/en/)
+[![Jarvis na prática: a swappable brain](https://linnoff88-dev.github.io/arckhe-jarvis-na-pratica/guia/)](https://linnoff88-dev.github.io/arckhe-jarvis-na-pratica/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -147,5 +147,5 @@ The brain never touches the machine. It returns `{"texto", "chamadas"}`; INTELEC
 
 ## Credits and license
 
-Built on [INTELECTO v2](https://github.com/linnoff88-dev/intelecto-v2) ([guide](https://linnoff88-dev.github.io/arckhe-jarvis-na-pratica/guia/) (in Portuguese)). MIT.  
+Built on [INTELECTO v2](https://github.com/linnoff88-dev/arckhe-intelecto-v2) ([guide](https://linnoff88-dev.github.io/arckhe-jarvis-na-pratica/guia/) (in Portuguese)). MIT.  
 Free on [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/), available directly on the internet.

@@ -1,6 +1,6 @@
 # 🧠 Jarvis en la práctica — cerebro intercambiable
 
-[![Jarvis en la práctica: cerebro intercambiable](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jarvis-na-pratica/guia/es/)
+[![Jarvis en la práctica: cerebro intercambiable](https://linnoff88-dev.github.io/arckhe-jarvis-na-pratica/guia/)](https://linnoff88-dev.github.io/arckhe-jarvis-na-pratica/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -147,5 +147,5 @@ El cerebro nunca toca la máquina. Devuelve `{"texto", "chamadas"}`; quien ejecu
 
 ## Créditos y licencia
 
-Construido sobre [INTELECTO v2](https://github.com/linnoff88-dev/intelecto-v2) ([guía](https://linnoff88-dev.github.io/arckhe-jarvis-na-pratica/guia/) (en portugués)). MIT.  
+Construido sobre [INTELECTO v2](https://github.com/linnoff88-dev/arckhe-intelecto-v2) ([guía](https://linnoff88-dev.github.io/arckhe-jarvis-na-pratica/guia/) (en portugués)). MIT.  
 Gratis en [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/), directamente en Internet.

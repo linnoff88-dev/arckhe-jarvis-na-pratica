@@ -147,5 +147,5 @@ O cérebro nunca toca na máquina. Ele devolve `{"texto", "chamadas"}`; quem rod
 
 ## Créditos e licença
 
-Construído sobre o [INTELECTO v2](https://github.com/linnoff88-dev/intelecto-v2) ([guia](https://linnoff88-dev.github.io/arckhe-jarvis-na-pratica/guia/index.html)). MIT.
+Construído sobre o [INTELECTO v2](https://github.com/linnoff88-dev/arckhe-intelecto-v2) ([guia](https://linnoff88-dev.github.io/arckhe-jarvis-na-pratica/guia/index.html)). MIT.
 Grátis no [https://linnoff88-dev.github.io/arckhe-jarvis-na-pratica](https://linnoff88-dev.github.io/arckhe-jarvis-na-pratica/guia/index.html), direto na internet.
